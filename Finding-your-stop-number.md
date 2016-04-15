@@ -16,3 +16,15 @@ See the following links for more information on sign types and bus stop numbers 
 
 * [Seattle/Tacoma/Puget Sound](http://pugetsound.onebusaway.org/p/FindingYourStopNumber.action)
 * [Tampa Bay](http://www.gohart.org/Style%20Library/GoHart/pdfs/using_oba.pdf)
+
+## In your OneBusAway mobile app
+
+You'll typically find the stop number on the screen that shows you arrival information.  For example, in OneBusAway for iPhone:
+
+![image](https://cloud.githubusercontent.com/assets/928045/14549907/13da2a66-0292-11e6-8a7b-de6919e60272.png)
+
+## On your agency website
+
+Many agencies have web sites that allow you to find out more information about bus stops.  See the below links to find the related page at your agency:
+
+* [Tampa Bay](http://tampabay.onebusaway.org/enterprise/)
