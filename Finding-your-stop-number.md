@@ -19,9 +19,9 @@ See the following links for more information on sign types and bus stop numbers 
 
 ## In your OneBusAway mobile app
 
-You'll typically find the stop number on the screen that shows you arrival information.  For example, in OneBusAway for iPhone:
+You'll typically find the stop number on the screen that shows you arrival information.  In the following screenshots from OneBusAway for iPhone and Android, you can see the stop number circled in red:
 
-![image](https://cloud.githubusercontent.com/assets/928045/14549907/13da2a66-0292-11e6-8a7b-de6919e60272.png)
+![image](https://cloud.githubusercontent.com/assets/928045/14578522/26dac00a-0358-11e6-90aa-f1c775bd6a78.png)
 
 ## On your agency website
 
