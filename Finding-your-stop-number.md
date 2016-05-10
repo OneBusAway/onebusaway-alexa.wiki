@@ -19,7 +19,7 @@ See the following links for more information on sign types and bus stop numbers 
 
 ## In your OneBusAway mobile app
 
-You'll typically find the stop number on the screen that shows you arrival information.  In the following screenshots from OneBusAway for iPhone and Android, you can see the stop number circled in red:
+You'll typically find the stop number on the screen that shows you arrival information.  In the following screenshots from OneBusAway for iPhone and Android (note you'll need to sign up for the latest [Android beta version](https://play.google.com/apps/testing/com.joulespersecond.seattlebusbot)), you can see the stop number circled in red:
 
 ![image](https://cloud.githubusercontent.com/assets/928045/14578522/26dac00a-0358-11e6-90aa-f1c775bd6a78.png)
 
