@@ -27,5 +27,6 @@ You'll typically find the stop number on the screen that shows you arrival infor
 
 Many agencies have web sites that allow you to find out more information about bus stops.  See the below links to find the related page at your agency:
 
+* [Atlanta, GA](http://atlanta.onebusaway.org/where/standard/)
 * [Puget Sound, WA (includes greater Seattle area)](http://pugetsound.onebusaway.org/where/standard/)
 * [Tampa Bay](http://tampabay.onebusaway.org/enterprise/)
