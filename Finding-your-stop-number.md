@@ -25,8 +25,12 @@ You'll typically find the stop number on the screen that shows you arrival infor
 
 ## On your agency website
 
-Many agencies have web sites that allow you to find out more information about bus stops.  See the below links to find the related page at your agency:
+Many agencies have web sites that allow you to find out more information about bus stops.  See the below links to find the related page at your agency/region:
 
 * [Atlanta, GA](http://atlanta.onebusaway.org/where/standard/)
 * [Puget Sound, WA (includes greater Seattle area)](http://pugetsound.onebusaway.org/where/standard/)
+* [Rogue Valley Transportation District, OR](http://www.rvtd.org/index.php)
+* [San Diego Metropolitan Transit System, California](https://www.sdmts.com/)
 * [Tampa Bay, FL](http://tampabay.onebusaway.org/enterprise/)
+* [Washington, D.C.](http://buseta.wmata.com/)
+* [York Region Transit \ VIVA, Canada](http://tripplanner.yrt.ca/hiwire?.a=iLocationLookup)
