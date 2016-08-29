@@ -29,4 +29,4 @@ Many agencies have web sites that allow you to find out more information about b
 
 * [Atlanta, GA](http://atlanta.onebusaway.org/where/standard/)
 * [Puget Sound, WA (includes greater Seattle area)](http://pugetsound.onebusaway.org/where/standard/)
-* [Tampa Bay](http://tampabay.onebusaway.org/enterprise/)
+* [Tampa Bay, FL](http://tampabay.onebusaway.org/enterprise/)
